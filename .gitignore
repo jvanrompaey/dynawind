@@ -1,0 +1,16 @@
+
+# Git specific
+__pycache__/
+
+# Datasets
+datasets/
+graphs_2023-2024*
+trainvalsets*
+
+# Environment
+env/
+
+
+
+
+
